@@ -1,4 +1,4 @@
-const CACHE = 'abusam-v1';
+const CACHE = 'abusam-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './logo.png', './icon-192.png'];
 
 self.addEventListener('install', (e) => {
