@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>مكتب أبو سام لخدمات الهجرة الأمريكية</title>
-<meta name="description" content="مكتب أبو سام لخدمات الهجرة الأمريكية: القرعة الأمريكية، لمّ الشمل، المنح الدراسية، وبرامج اللجوء. تعرف على الأوراق المطلوبة وتواصل معنا على واتساب.">
+<meta name="description" content="مكتب أبو سام لخدمات الهجرة الأمريكية: القرعة الأمريكية، لمّ الشمل، المنح الدراسية، برامج اللجوء، وتأشيرة الزيارة. عبّئ طلبك وأرسله على واتساب.">
 <meta name="theme-color" content="#0F2240">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -13,38 +13,73 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-:root{--navy:#0F2240;--navy2:#16304F;--gold:#D6B36A;--gold-d:#B8913F;--ink:#E8EEF7;--muted:#A9BAD1;--line:rgba(214,179,106,.28)}
+:root{--navy:#0F2240;--gold:#D6B36A;--gold-d:#B8913F;--ink:#E8EEF7;--muted:#A9BAD1;--line:rgba(214,179,106,.28);--field:rgba(255,255,255,.06)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#1B3A5F 0%,#0F2240 55%,#0B1A31 100%);background-attachment:fixed;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;line-height:1.75;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#1B3A5F 0%,#0F2240 55%,#0B1A31 100%);background-attachment:fixed;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;line-height:1.7;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 .hero{padding:26px 20px 6px;text-align:center}
 .logo{width:164px;height:auto;border-radius:12px;display:block;margin:0 auto 14px;box-shadow:0 12px 28px rgba(0,0,0,.4)}
 h1{font-size:26px;margin:0;color:#fff;letter-spacing:.2px}
 .sub{margin:2px 0 10px;color:var(--gold);font-weight:700;font-size:15px}
 .tag{margin:0 auto;max-width:36ch;color:var(--muted);font-size:14.5px}
-.sec{font-size:17px;color:var(--gold);margin:24px 6px 2px;font-weight:800;letter-spacing:.3px}
+.sec{font-size:17px;color:var(--gold);margin:24px 6px 2px;font-weight:800}
 .hint{margin:0 6px 12px;color:var(--muted);font-size:13px}
 main{padding:0 14px}
-details{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:16px;margin:0 0 12px;overflow:hidden}
-details[open]{border-color:rgba(214,179,106,.55);background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.04))}
-summary{display:flex;align-items:center;gap:12px;padding:13px 14px;cursor:pointer;list-style:none;font-weight:700;font-size:16px}
-summary::-webkit-details-marker{display:none}
-summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.card{display:flex;align-items:center;gap:12px;width:100%;text-align:right;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin:0 0 12px;color:var(--ink);font:inherit;font-weight:700;font-size:16px;cursor:pointer;transition:border-color .18s,transform .12s}
+.card:active{transform:scale(.99)}
+.card:hover{border-color:rgba(214,179,106,.6)}
 .ic{flex:0 0 42px;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(214,179,106,.12);border:1px solid rgba(214,179,106,.32)}
 .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.chev{margin-inline-start:auto;color:var(--gold);flex:0 0 auto;transition:transform .2s}
-details[open] .chev{transform:rotate(180deg)}
-.body{padding:2px 16px 16px}
-.lbl{color:var(--gold);font-size:13px;font-weight:700;margin:6px 0 4px}
-ul{margin:0;padding-inline-start:20px}
-li{margin:5px 0;font-size:14.5px;color:#DCE6F3}
-.wa{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:15px;background:linear-gradient(180deg,var(--gold),var(--gold-d));color:#0F2240;text-decoration:none;font-weight:800;font-size:15px;padding:12px;border-radius:12px}
-.wa svg{width:20px;height:20px;fill:#0F2240}
+.card .chev{margin-inline-start:auto;color:var(--gold);flex:0 0 auto}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 16px 4px}
+.num{direction:ltr;display:block;margin-top:4px;color:#DCE6F3;font-weight:700;letter-spacing:.5px}
 .bar{position:fixed;inset-inline:0;bottom:0;z-index:9;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(11,26,49,.7),#0B1A31 62%)}
 .bar a{display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06331A;font-weight:800;text-decoration:none;padding:13px;border-radius:14px;font-size:16px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
 .bar svg{width:22px;height:22px;fill:#06331A}
-footer{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 16px 4px}
-.num{direction:ltr;display:block;margin-top:4px;color:#DCE6F3;font-weight:700;letter-spacing:.5px}
+
+/* modal */
+.overlay{position:fixed;inset:0;z-index:50;display:none;background:rgba(4,10,20,.72);backdrop-filter:blur(3px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 10px calc(20px + env(safe-area-inset-bottom))}
+.overlay.on{display:block;animation:fade .18s ease-out}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sheet{max-width:520px;margin:0 auto;background:linear-gradient(180deg,#173252,#0E1F3A 55%);border:1px solid var(--line);border-radius:20px;padding:16px 16px 18px;animation:pop .22s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.sheet header{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.sheet h2{font-size:18px;margin:0;color:#fff}
+.x{margin-inline-start:auto;background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--ink);width:34px;height:34px;border-radius:10px;font-size:18px;line-height:1;cursor:pointer}
+.docs{background:rgba(214,179,106,.08);border:1px solid rgba(214,179,106,.22);border-radius:12px;padding:10px 12px;margin:10px 0 14px}
+.docs b{color:var(--gold);font-size:12.5px;display:block;margin-bottom:2px}
+.docs ul{margin:0;padding-inline-start:18px}
+.docs li{font-size:13px;color:#D7E2F1;margin:3px 0}
+.f{margin:0 0 12px}
+.f label{display:block;font-size:13.5px;color:#DCE6F3;margin-bottom:5px;font-weight:600}
+.f label .req{color:var(--gold)}
+.f input,.f select,.f textarea{width:100%;background:var(--field);border:1px solid rgba(255,255,255,.14);color:#fff;border-radius:11px;padding:11px 12px;font:inherit;font-size:15px;outline:none;transition:border-color .15s,box-shadow .15s}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,179,106,.16)}
+.f input::placeholder,.f textarea::placeholder{color:#7E90A8}
+.f select{appearance:none;background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23D6B36A' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 12px center;padding-left:34px}
+.f textarea{min-height:72px;resize:vertical}
+.f .hintline{color:var(--muted);font-size:12px;margin-top:4px}
+.err{border-color:#E4735F !important;box-shadow:0 0 0 3px rgba(228,115,95,.15) !important}
+.emsg{color:#F09A87;font-size:12px;margin-top:4px;display:none}
+.emsg.on{display:block}
+.kids{border:1px dashed rgba(214,179,106,.35);border-radius:12px;padding:10px;margin-bottom:10px}
+.kid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.kid .f{margin:0}
+.add{background:rgba(214,179,106,.12);border:1px solid rgba(214,179,106,.4);color:var(--gold);font:inherit;font-weight:700;font-size:13.5px;padding:9px 12px;border-radius:10px;cursor:pointer;width:100%}
+.chks{display:flex;flex-wrap:wrap;gap:8px}
+.chk{display:flex;align-items:center;gap:7px;background:var(--field);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 11px;font-size:13.5px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:var(--gold)}
+.acts{display:grid;gap:9px;margin-top:16px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:13px;padding:14px;font:inherit;font-weight:800;font-size:15.5px;cursor:pointer;text-decoration:none}
+.btn-wa{background:#25D366;color:#06331A}
+.btn-wa svg{width:21px;height:21px;fill:#06331A}
+.btn-copy{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
+.btn-reset{background:transparent;color:var(--muted);font-weight:600;font-size:13px;padding:8px}
+.saved{text-align:center;color:#8FB8A0;font-size:12px;margin-top:10px;min-height:16px}
+.note{color:var(--muted);font-size:12px;text-align:center;margin-top:8px}
+.toast{position:fixed;inset-inline:0;bottom:calc(96px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:60;pointer-events:none}
+.toast span{background:#12283F;border:1px solid var(--gold);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transform:translateY(8px);transition:.25s}
+.toast.on span{opacity:1;transform:none}
 @media(min-width:520px){main{max-width:520px;margin:0 auto}.bar{padding-inline:calc(50% - 246px)}}
 </style>
 </head>
@@ -54,102 +89,13 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 16px 4
   <img class="logo" src="logo.png" alt="شعار مكتب أبو سام لخدمات الهجرة الأمريكية" width="556" height="360">
   <h1>مكتب أبو سام</h1>
   <p class="sub">لخدمات الهجرة الأمريكية</p>
-  <p class="tag">استشارات ومتابعة في القرعة الأمريكية، لمّ الشمل، المنح الدراسية، وبرامج اللجوء.</p>
+  <p class="tag">اختر الخدمة، عبّئ البيانات، وأرسل طلبك على واتساب في دقيقة.</p>
 </header>
 
 <main>
   <h2 class="sec">الخدمات</h2>
-  <p class="hint">اضغط على الخدمة لعرض الأوراق المطلوبة</p>
-
-  <details>
-    <summary>
-      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg></span>
-      <span>القرعة الأمريكية</span>
-      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="body">
-      <p class="lbl">الأوراق المطلوبة</p>
-      <ul>
-        <li>جواز سفر ساري، وإن لم يكن متوفراً وقت التقديم: شهادة الميلاد.</li>
-        <li>صورة شخصية حديثة بالمواصفات المطلوبة (خلفية بيضاء، بدون نظارة).</li>
-        <li>شهادة الميلاد.</li>
-        <li>بيانات الحالة الاجتماعية والعنوان الحالي.</li>
-        <li>المؤهل الدراسي، أو إثبات خبرة عمل سنتين في مهنة معتمدة.</li>
-      </ul>
-      <a class="wa" href="https://wa.me/967738007778?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%82%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9.">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.4.6 2.8.5a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-        تواصل واتساب
-      </a>
-    </div>
-  </details>
-
-  <details>
-    <summary>
-      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="7.5" r="3"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M2.5 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M15 14.8c2.9 0 5.5 1.6 5.5 4.2"/></svg></span>
-      <span>لمّ الشمل العائلي</span>
-      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="body">
-      <p class="lbl">الأوراق المطلوبة</p>
-      <ul>
-        <li>صورة جواز السفر أو ما يثبت الجنسية لمقدّم الطلب.</li>
-        <li>ما يثبت صلة القرابة: عقد الزواج أو شهادات الميلاد.</li>
-        <li>إثبات الوضع القانوني أو الإقامة في أمريكا.</li>
-        <li>إقرار الدعم المالي ومستندات الدخل أو الإقرار الضريبي.</li>
-        <li>جواز سفر المقيم وشهادة ميلاده وصوره الشخصية.</li>
-      </ul>
-      <a class="wa" href="https://wa.me/967738007778?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%84%D9%85%D9%91%20%D8%A7%D9%84%D8%B4%D9%85%D9%84.">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.4.6 2.8.5a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-        تواصل واتساب
-      </a>
-    </div>
-  </details>
-
-  <details>
-    <summary>
-      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 8.5 12 4l9.5 4.5L12 13 2.5 8.5z"/><path d="M6 10.6V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.4"/><path d="M21.5 8.5v5"/></svg></span>
-      <span>المنح الدراسية</span>
-      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="body">
-      <p class="lbl">الأوراق المطلوبة</p>
-      <ul>
-        <li>شهادة الثانوية أو البكالوريوس وكشوف الدرجات.</li>
-        <li>جواز السفر.</li>
-        <li>شهادة اللغة إن وجدت.</li>
-        <li>السيرة الذاتية.</li>
-        <li>رسالة الدافع.</li>
-        <li>خطابات التوصية حسب متطلبات المنحة.</li>
-      </ul>
-      <a class="wa" href="https://wa.me/967738007778?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AD%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9.">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.4.6 2.8.5a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-        تواصل واتساب
-      </a>
-    </div>
-  </details>
-
-  <details>
-    <summary>
-      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-3.9"/></svg></span>
-      <span>برامج اللجوء</span>
-      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="body">
-      <p class="lbl">الأوراق المطلوبة</p>
-      <ul>
-        <li>إثبات تسجيل اللاجئ أو وثيقة الهوية.</li>
-        <li>جواز السفر أو بطاقة الهوية.</li>
-        <li>إثبات محل السكن الحالي.</li>
-        <li>المستندات التعليمية.</li>
-        <li>السيرة الذاتية.</li>
-        <li>ما يثبت الحالة العائلية.</li>
-      </ul>
-      <a class="wa" href="https://wa.me/967738007778?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1.">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.4.6 2.8.5a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-        تواصل واتساب
-      </a>
-    </div>
-  </details>
+  <p class="hint">اضغط على الخدمة لتعرف الأوراق المطلوبة وتعبّئ الطلب</p>
+  <div id="services"></div>
 </main>
 
 <footer>
@@ -164,15 +110,379 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 16px 4
   </a>
 </div>
 
+<div class="toast" id="toast"><span></span></div>
+<div class="overlay" id="overlay"></div>
+
 <script>
-document.querySelectorAll('details').forEach(function(d){
-  d.addEventListener('toggle',function(){
-    if(d.open){document.querySelectorAll('details').forEach(function(o){if(o!==d)o.open=false;});}
+(function(){
+  var WA = '967738007778';
+  var ICON = {
+    globe:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>',
+    family:'<svg viewBox="0 0 24 24"><circle cx="8.5" cy="7.5" r="3"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M2.5 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M15 14.8c2.9 0 5.5 1.6 5.5 4.2"/></svg>',
+    cap:'<svg viewBox="0 0 24 24"><path d="M2.5 8.5 12 4l9.5 4.5L12 13 2.5 8.5z"/><path d="M6 10.6V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.4"/><path d="M21.5 8.5v5"/></svg>',
+    shield:'<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-3.9"/></svg>',
+    plane:'<svg viewBox="0 0 24 24"><path d="M10.2 13.8 3 11.4l1.6-1.6 5.6.9 3.4-3.4-1-3.3L14.3 2l2.2 4.3 4.3 2.2-1.7 1.7-3.3-1-3.4 3.4.9 5.6-1.6 1.6-2.4-7.2z"/><path d="M4 20h9"/></svg>'
+  };
+  var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>';
+
+  var SERVICES = [
+    {
+      id:'lottery', title:'القرعة الأمريكية', icon:'globe',
+      docs:['جواز سفر ساري، أو شهادة الميلاد إذا لم يكن متوفراً','صورة شخصية 600×600، خلفية بيضاء، بلا نظارة','شهادة الميلاد','بيانات الحالة الاجتماعية والعنوان','المؤهل الدراسي أو خبرة عمل سنتين'],
+      fields:[
+        {id:'name', label:'الاسم الكامل', type:'text', req:true, ph:'الاسم كما في الجواز'},
+        {id:'age', label:'العمر', type:'number', req:true, min:16, max:99},
+        {id:'birth', label:'تاريخ الميلاد', type:'date', req:true, past:true},
+        {id:'passport', label:'رقم الجواز', type:'text', ph:'اتركه فارغاً إن لم يكن صادراً'},
+        {id:'pass_issue', label:'تاريخ إصدار الجواز', type:'date', mustBeBefore:'pass_exp'},
+        {id:'pass_exp', label:'تاريخ انتهاء الجواز', type:'date', mustBeAfter:'pass_issue'},
+        {id:'spouse', label:'اسم الزوجة', type:'text'},
+        {id:'spouse_birth', label:'تاريخ ميلاد الزوجة', type:'date', past:true},
+        {id:'address', label:'العنوان', type:'text', req:true, ph:'المدينة، الحي، أقرب معلم'},
+        {id:'housing', label:'السكن الحالي', type:'text', ph:'ملك / إيجار / مع الأسرة'},
+        {id:'note', label:'ملاحظات', type:'textarea'}
+      ],
+      kids:true,
+      photoNote:'الصورة الشخصية: 600×600 بكسل، خلفية بيضاء، بلا نظارات، حديثة.'
+    },
+    {
+      id:'reunion', title:'لمّ الشمل العائلي', icon:'family',
+      docs:['صورة جواز السفر أو ما يثبت الجنسية لمقدّم الطلب','ما يثبت صلة القرابة: عقد الزواج أو شهادات الميلاد','إثبات الوضع القانوني أو الإقامة في أمريكا','إقرار الدعم المالي ومستندات الدخل','جواز سفر المقيم وشهادة ميلاده وصوره'],
+      fields:[
+        {id:'name', label:'اسم مقدّم الطلب', type:'text', req:true},
+        {id:'relation', label:'صلة القرابة', type:'select', req:true, options:['زوج/زوجة','ابن/ابنة','أب/أم','أخ/أخت','أخرى']},
+        {id:'status', label:'الوضع في أمريكا', type:'select', req:true, options:['مواطن أمريكي','مقيم دائم (جرين كارد)','قيد الإجراء']},
+        {id:'benef_name', label:'اسم الشخص المُراد لمّه', type:'text', req:true},
+        {id:'benef_birth', label:'تاريخ ميلاده', type:'date', past:true},
+        {id:'benef_pass', label:'رقم جوازه', type:'text'},
+        {id:'country', label:'بلد إقامته الحالي', type:'text', req:true},
+        {id:'phone', label:'رقم الواتساب', type:'tel', req:true, ph:'+967...'},
+        {id:'note', label:'ملاحظات', type:'textarea'}
+      ]
+    },
+    {
+      id:'scholarship', title:'المنح الدراسية', icon:'cap',
+      docs:['شهادة الثانوية أو البكالوريوس وكشوف الدرجات','جواز السفر','شهادة اللغة إن وجدت','السيرة الذاتية','رسالة الدافع','خطابات التوصية حسب المنحة'],
+      fields:[
+        {id:'name', label:'الاسم الكامل', type:'text', req:true},
+        {id:'age', label:'العمر', type:'number', min:15, max:70},
+        {id:'degree', label:'آخر مؤهل دراسي', type:'select', req:true, options:['ثانوية عامة','بكالوريوس','ماجستير','دكتوراه','دبلوم']},
+        {id:'major', label:'التخصص', type:'text'},
+        {id:'grade', label:'المعدل أو التقدير', type:'text', ph:'مثال: 85% أو جيد جداً'},
+        {id:'lang', label:'شهادة اللغة', type:'select', options:['لا يوجد','IELTS','TOEFL','Duolingo','أخرى']},
+        {id:'lang_score', label:'درجة اللغة', type:'text'},
+        {id:'country', label:'بلد الإقامة الحالي', type:'text', req:true},
+        {id:'target', label:'المنحة أو التخصص المطلوب', type:'text', ph:'إن كنت تعرف منحة محددة'},
+        {id:'phone', label:'رقم الواتساب', type:'tel', req:true},
+        {id:'note', label:'ملاحظات', type:'textarea'}
+      ]
+    },
+    {
+      id:'refugee', title:'برامج اللجوء', icon:'shield',
+      docs:['إثبات تسجيل اللاجئ أو وثيقة الهوية','جواز السفر أو بطاقة الهوية','إثبات محل السكن الحالي','المستندات التعليمية','السيرة الذاتية','ما يثبت الحالة العائلية'],
+      fields:[
+        {id:'name', label:'الاسم الكامل', type:'text', req:true},
+        {id:'nationality', label:'الجنسية', type:'text', req:true},
+        {id:'residence', label:'بلد الإقامة الحالي', type:'text', req:true},
+        {id:'reg', label:'حالة التسجيل', type:'select', req:true, options:['مسجل لاجئ','قيد التسجيل','غير مسجل']},
+        {id:'birth', label:'تاريخ الميلاد', type:'date', past:true},
+        {id:'family', label:'عدد أفراد الأسرة', type:'number', min:1, max:30},
+        {id:'docs_have', label:'المستندات المتوفرة', type:'checks', options:['وثيقة لجوء','جواز سفر','إثبات سكن','مستندات تعليمية','سيرة ذاتية']},
+        {id:'phone', label:'رقم الواتساب', type:'tel', req:true},
+        {id:'note', label:'ملاحظات', type:'textarea'}
+      ]
+    },
+    {
+      id:'visit', title:'تأشيرة زيارة أمريكا', icon:'plane',
+      docs:['جواز سفر ساري','صورة شخصية حديثة','كشف حساب بنكي حديث','إثبات العمل أو الدراسة','حجز فندقي أو دعوة','خط سير الرحلة'],
+      fields:[
+        {id:'name', label:'الاسم الكامل', type:'text', req:true},
+        {id:'birth', label:'تاريخ الميلاد', type:'date', past:true},
+        {id:'passport', label:'رقم الجواز', type:'text'},
+        {id:'purpose', label:'الغرض من الزيارة', type:'select', req:true, options:['سياحة','عمل','علاج','زيارة عائلة','دراسة قصيرة']},
+        {id:'duration', label:'المدة المتوقعة', type:'text', ph:'مثال: أسبوعين'},
+        {id:'refused', label:'هل رُفضت لك تأشيرة أمريكية سابقاً؟', type:'select', req:true, options:['لا','نعم']},
+        {id:'job', label:'العمل الحالي', type:'text'},
+        {id:'city', label:'المدينة المقصودة', type:'text'},
+        {id:'phone', label:'رقم الواتساب', type:'tel', req:true},
+        {id:'note', label:'ملاحظات', type:'textarea'}
+      ]
+    }
+  ];
+
+  var overlay = document.getElementById('overlay');
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function toast(msg){
+    toastEl.firstElementChild.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* ---------- cards ---------- */
+  var list = document.getElementById('services');
+  SERVICES.forEach(function(s){
+    var b = document.createElement('button');
+    b.className = 'card';
+    b.type = 'button';
+    b.innerHTML = '<span class="ic">'+ICON[s.icon]+'</span><span>'+esc(s.title)+'</span>'+CHEV;
+    b.addEventListener('click', function(){ open(s.id); });
+    list.appendChild(b);
   });
-});
-if('serviceWorker' in navigator){
-  window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});
-}
+
+  /* ---------- storage ---------- */
+  function key(id){ return 'abusam:' + id; }
+  function load(id){ try { return JSON.parse(localStorage.getItem(key(id)) || '{}'); } catch(e){ return {}; } }
+  function save(id, data){ try { localStorage.setItem(key(id), JSON.stringify(data)); } catch(e){} }
+
+  function todayISO(){ var d = new Date(); return d.toISOString().slice(0,10); }
+
+  /* ---------- form rendering ---------- */
+  function fieldHTML(f, val){
+    var req = f.req ? '<span class="req">*</span>' : '';
+    var v = (val === undefined || val === null) ? '' : String(val);
+    var html = '<div class="f" data-f="'+f.id+'"><label for="fld_'+f.id+'">'+esc(f.label)+' '+req+'</label>';
+    if(f.type === 'select'){
+      html += '<select id="fld_'+f.id+'" data-id="'+f.id+'"><option value="">— اختر —</option>';
+      f.options.forEach(function(o){
+        html += '<option value="'+esc(o)+'"'+(v === o ? ' selected' : '')+'>'+esc(o)+'</option>';
+      });
+      html += '</select>';
+    } else if(f.type === 'textarea'){
+      html += '<textarea id="fld_'+f.id+'" data-id="'+f.id+'" placeholder="'+esc(f.ph||'')+'">'+esc(v)+'</textarea>';
+    } else if(f.type === 'checks'){
+      var arr = Array.isArray(val) ? val : [];
+      html += '<div class="chks">';
+      f.options.forEach(function(o){
+        html += '<label class="chk"><input type="checkbox" data-id="'+f.id+'" value="'+esc(o)+'"'+(arr.indexOf(o)>-1?' checked':'')+'> '+esc(o)+'</label>';
+      });
+      html += '</div>';
+    } else {
+      var attrs = '';
+      if(f.type === 'number'){ if(f.min!=null) attrs += ' min="'+f.min+'"'; if(f.max!=null) attrs += ' max="'+f.max+'"'; attrs += ' inputmode="numeric"'; }
+      if(f.type === 'date' && f.past){ attrs += ' max="'+todayISO()+'"'; }
+      html += '<input id="fld_'+f.id+'" data-id="'+f.id+'" type="'+f.type+'" value="'+esc(v)+'" placeholder="'+esc(f.ph||'')+'"'+attrs+'>';
+    }
+    html += '<div class="emsg" id="err_'+f.id+'"></div></div>';
+    return html;
+  }
+
+  function kidsHTML(kids){
+    var html = '<div class="f"><label>الأطفال</label><div class="kids" id="kidsBox"></div>'+
+      '<button type="button" class="add" id="addKid">+ أضف طفل</button>'+
+      '<div class="hintline">أضف كل طفل باسمه وتاريخ ميلاده. اتركه فارغاً إن لم يكن لديك أطفال.</div></div>';
+    return html;
+  }
+
+  function kidRow(name, birth){
+    var d = document.createElement('div');
+    d.className = 'kid';
+    d.innerHTML = '<div class="f"><input type="text" data-kid="name" placeholder="اسم الطفل" value="'+esc(name||'')+'"></div>'+
+                  '<div class="f"><input type="date" data-kid="birth" max="'+todayISO()+'" value="'+esc(birth||'')+'"></div>';
+    return d;
+  }
+
+  var current = null;
+
+  function open(id){
+    var s = SERVICES.filter(function(x){ return x.id === id; })[0];
+    if(!s) return;
+    current = s;
+    var data = load(s.id);
+    var html = '<div class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(s.title)+'">'+
+      '<header><span class="ic">'+ICON[s.icon]+'</span><h2>'+esc(s.title)+'</h2><button class="x" type="button" aria-label="إغلاق">✕</button></header>'+
+      '<div class="docs"><b>الأوراق المطلوبة</b><ul>'+s.docs.map(function(d){return '<li>'+esc(d)+'</li>';}).join('')+'</ul></div>'+
+      '<form id="reqForm" novalidate>';
+    s.fields.forEach(function(f){ html += fieldHTML(f, data[f.id]); });
+    if(s.kids) html += kidsHTML();
+    if(s.photoNote) html += '<p class="note">'+esc(s.photoNote)+'</p>';
+    html += '<div class="acts">'+
+      '<button type="submit" class="btn btn-wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.4.6 2.8.5a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg> أرسل الطلب على واتساب</button>'+
+      '<button type="button" class="btn btn-copy" id="copyBtn">انسخ البيانات</button>'+
+      '<button type="button" class="btn btn-reset" id="resetBtn">مسح البيانات المحفوظة</button>'+
+      '</div><div class="saved" id="savedMsg"></div>'+
+      '<p class="note">بياناتك تُحفظ على جهازك فقط، ولا تُرسل لأي مكان إلا واتساب المكتب عند ضغطك «إرسال».</p>'+
+      '</form></div>';
+    overlay.innerHTML = html;
+    overlay.classList.add('on');
+    document.body.style.overflow = 'hidden';
+
+    var box = overlay.querySelector('#kidsBox');
+    (data.kids || []).forEach(function(k){ box.appendChild(kidRow(k.name, k.birth)); });
+    if(!box.children.length) box.appendChild(kidRow('',''));
+
+    overlay.querySelector('.x').addEventListener('click', close);
+    overlay.querySelector('#addKid').addEventListener('click', function(){ box.appendChild(kidRow('','')); box.lastChild.querySelector('input').focus(); persist(); });
+    overlay.querySelector('#reqForm').addEventListener('submit', function(e){ e.preventDefault(); submit(s); });
+    overlay.querySelector('#copyBtn').addEventListener('click', function(){ copy(s); });
+    overlay.querySelector('#resetBtn').addEventListener('click', function(){
+      if(!confirm('مسح البيانات المحفوظة لهذه الخدمة؟')) return;
+      try{ localStorage.removeItem(key(s.id)); }catch(e){}
+      close(); open(s.id);
+    });
+    overlay.addEventListener('input', persist);
+    overlay.addEventListener('change', persist);
+    var first = overlay.querySelector('input,select,textarea');
+    if(first) setTimeout(function(){ first.focus({preventScroll:true}); }, 60);
+    if(location.hash !== '#'+s.id) history.replaceState(null,'','#'+s.id);
+  }
+
+  function close(){
+    overlay.classList.remove('on');
+    overlay.innerHTML = '';
+    document.body.style.overflow = '';
+    current = null;
+    if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+  }
+
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('on')) close(); });
+
+  /* ---------- read + persist ---------- */
+  function collect(s){
+    var out = {};
+    s.fields.forEach(function(f){
+      if(f.type === 'checks'){
+        out[f.id] = Array.prototype.slice.call(overlay.querySelectorAll('input[data-id="'+f.id+'"]:checked')).map(function(i){ return i.value; });
+      } else {
+        var el = overlay.querySelector('[data-id="'+f.id+'"]');
+        out[f.id] = el ? el.value.trim() : '';
+      }
+    });
+    if(s.kids){
+      out.kids = Array.prototype.slice.call(overlay.querySelectorAll('#kidsBox .kid')).map(function(row){
+        return { name: row.querySelector('[data-kid="name"]').value.trim(), birth: row.querySelector('[data-kid="birth"]').value.trim() };
+      }).filter(function(k){ return k.name || k.birth; });
+    }
+    return out;
+  }
+
+  function persist(){
+    if(!current) return;
+    save(current.id, collect(current));
+    var m = overlay.querySelector('#savedMsg');
+    if(m){ m.textContent = 'تم الحفظ تلقائياً على جهازك'; setTimeout(function(){ if(m.textContent) m.textContent = ''; }, 1800); }
+  }
+
+  /* ---------- validation ---------- */
+  function validDate(v){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+    var d = new Date(v + 'T00:00:00');
+    return !isNaN(d.getTime());
+  }
+
+  function setErr(f, msg){
+    var box = overlay.querySelector('[data-f="'+f.id+'"]');
+    if(!box) return;
+    var input = box.querySelector('input,select,textarea');
+    var em = overlay.querySelector('#err_'+f.id);
+    if(msg){ if(input) input.classList.add('err'); if(em){ em.textContent = msg; em.classList.add('on'); } }
+    else { if(input) input.classList.remove('err'); if(em){ em.textContent=''; em.classList.remove('on'); } }
+  }
+
+  function validate(s, data){
+    var ok = true;
+    s.fields.forEach(function(f){
+      setErr(f, '');
+      if(f.type === 'checks') return;
+      var v = data[f.id] || '';
+      if(f.req && !v){ setErr(f, 'هذا الحقل مطلوب'); ok = false; return; }
+      if(!v) return;
+      if(f.type === 'date'){
+        if(!validDate(v)){ setErr(f, 'تاريخ غير صحيح'); ok = false; return; }
+        if(f.past && v > todayISO()){ setErr(f, 'التاريخ يجب أن يكون في الماضي'); ok = false; return; }
+        if(f.mustBeBefore && data[f.mustBeBefore] && validDate(data[f.mustBeBefore]) && v >= data[f.mustBeBefore]){ setErr(f, 'يجب أن يكون قبل تاريخ الانتهاء'); ok = false; return; }
+        if(f.mustBeAfter && data[f.mustBeAfter] && validDate(data[f.mustBeAfter]) && v <= data[f.mustBeAfter]){ setErr(f, 'يجب أن يكون بعد تاريخ الإصدار'); ok = false; return; }
+      }
+      if(f.type === 'number'){
+        var n = Number(v);
+        if(isNaN(n)){ setErr(f, 'أدخل رقماً صحيحاً'); ok = false; return; }
+        if(f.min != null && n < f.min){ setErr(f, 'القيمة أقل من الحد الأدنى'); ok = false; return; }
+        if(f.max != null && n > f.max){ setErr(f, 'القيمة أكبر من الحد الأعلى'); ok = false; return; }
+      }
+      if(f.type === 'tel' && v.replace(/[^\d]/g,'').length < 7){ setErr(f, 'رقم غير صحيح'); ok = false; }
+    });
+    if(s.kids){
+      (data.kids||[]).forEach(function(k, i){
+        if(k.name && !k.birth){ toast('أضف تاريخ ميلاد الطفل ' + k.name); ok = false; }
+        if(!k.name && k.birth){ toast('أضف اسم الطفل'); ok = false; }
+        if(k.birth && !validDate(k.birth)){ toast('تاريخ ميلاد الطفل غير صحيح'); ok = false; }
+      });
+    }
+    return ok;
+  }
+
+  /* ---------- message ---------- */
+  function buildMessage(s, data){
+    var lines = ['*طلب خدمة: ' + s.title + '*', ''];
+    s.fields.forEach(function(f){
+      var v = data[f.id];
+      if(f.type === 'checks'){ if(v && v.length) lines.push(f.label + ': ' + v.join('، ')); return; }
+      if(v) lines.push(f.label + ': ' + v);
+    });
+    if(s.kids && data.kids && data.kids.length){
+      lines.push('');
+      lines.push('الأطفال:');
+      data.kids.forEach(function(k, i){
+        lines.push((i+1) + '. ' + (k.name || '—') + (k.birth ? ' — ' + k.birth : ''));
+      });
+    }
+    lines.push('');
+    lines.push('— أُرسل من تطبيق مكتب أبو سام');
+    return lines.join('\n');
+  }
+
+  function submit(s){
+    var data = collect(s);
+    if(!validate(s, data)){
+      var firstErr = overlay.querySelector('.err');
+      if(firstErr) firstErr.scrollIntoView({behavior:'smooth', block:'center'});
+      toast('راجع الحقول المطلوبة');
+      return;
+    }
+    save(s.id, data);
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(buildMessage(s, data));
+    window.open(url, '_blank');
+  }
+
+  function copy(s){
+    var data = collect(s);
+    if(!validate(s, data)){ toast('راجع الحقول المطلوبة'); return; }
+    var txt = buildMessage(s, data);
+    var done = function(){ toast('تم نسخ البيانات'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt, done); });
+    } else { fallbackCopy(txt, done); }
+  }
+
+  function fallbackCopy(txt, done){
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ toast('لم يتم النسخ، حدّد النص يدوياً'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- deep link ---------- */
+  function fromHash(){
+    var id = (location.hash || '').replace('#','');
+    if(id && SERVICES.some(function(s){ return s.id === id; })) open(id);
+  }
+  window.addEventListener('hashchange', function(){
+    var id = (location.hash || '').replace('#','');
+    if(id && !overlay.classList.contains('on')) fromHash();
+  });
+  fromHash();
+
+  /* ---------- service worker ---------- */
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+})();
 </script>
 </body>
 </html>
