@@ -1,4 +1,4 @@
-const CACHE = 'abusam-v2';
+const CACHE = 'abusam-v3';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './logo.png', './icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -15,8 +15,22 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
-  if (new URL(req.url).origin !== self.location.origin) return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
 
+  // pages: try the network first so updates arrive, fall back to the cache offline
+  if (req.mode === 'navigate') {
+    e.respondWith(
+      fetch(req).then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put('./index.html', copy));
+        return res;
+      }).catch(() => caches.match('./index.html').then((hit) => hit || caches.match('./')))
+    );
+    return;
+  }
+
+  // assets: cache first, refresh in the background
   e.respondWith(
     caches.match(req).then((hit) => {
       const net = fetch(req).then((res) => {
@@ -25,7 +39,7 @@ self.addEventListener('fetch', (e) => {
           caches.open(CACHE).then((c) => c.put(req, copy));
         }
         return res;
-      }).catch(() => hit || caches.match('./index.html'));
+      }).catch(() => hit);
       return hit || net;
     })
   );
